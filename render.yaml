@@ -1,10 +1,4 @@
-# Render.com Blueprint — Deploy HM.com + Managed PostgreSQL without Vercel
-databases:
-  - name: hm-com-db
-    databaseName: hm_com
-    user: hm_user
-    plan: free
-
+# Render.com Free Web Service Blueprint (pair with free Neon.tech PostgreSQL)
 services:
   - type: web
     name: hm-com
@@ -17,9 +11,7 @@ services:
       - key: NODE_ENV
         value: production
       - key: DATABASE_URL
-        fromDatabase:
-          name: hm-com-db
-          property: connectionString
+        sync: false
       - key: APP_ENCRYPTION_KEY
         generateValue: true
       - key: SESSION_COOKIE_SECRET
