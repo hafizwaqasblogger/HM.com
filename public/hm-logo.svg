@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 56" fill="none">
+  <defs>
+    <linearGradient id="hmWordGrad" x1="4" y1="4" x2="52" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="48" height="48" rx="12" fill="url(#hmWordGrad)" />
+  <rect x="5.5" y="5.5" width="45" height="45" rx="10.5" stroke="white" stroke-opacity="0.25" stroke-width="1.2" />
+  <path d="M14 17V39M14 28H25M25 17V39" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M30 39V18.5L35.5 28L41 18.5V39" stroke="white" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="14" cy="17" r="2" fill="#A5F3FC" />
+  <circle cx="25" cy="28" r="2" fill="#A5F3FC" />
+  <circle cx="41" cy="18.5" r="2" fill="#A5F3FC" />
+  <text x="64" y="31" fill="#0F172A" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="800" letter-spacing="-0.5">HM.com</text>
+  <text x="64" y="45" fill="#64748B" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.4">SEO INTENT ARCHITECT</text>
+</svg>
